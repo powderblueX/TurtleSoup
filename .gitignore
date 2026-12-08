@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+.vite/
+
+# local data and runtime files
+data/
+.cache/
+.tmp-test*/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# packages
+*.tar.gz
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
